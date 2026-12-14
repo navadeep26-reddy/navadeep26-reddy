@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./arcade.svg" width="100%" alt="Player 1: YOUR NAME" />
+  <img src="./arcade.svg" width="100%" alt="Player 1: MOTHE NAVADEEP REDDY " />
 </p>
 
 ## 🧙 Character stats

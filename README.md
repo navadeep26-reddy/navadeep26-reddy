@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090514,50:9333EA,100:22D3EE&height=230&section=header&text=NAVADEEP.exe&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=MOTHE%20NAVADEEP%20REDDY&descAlignY=58"/>

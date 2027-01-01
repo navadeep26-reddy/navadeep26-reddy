@@ -1,181 +1,61 @@
-<div align="center">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090514,50:9333EA,100:22D3EE&height=230&section=header&text=NAVADEEP.exe&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=MOTHE%20NAVADEEP%20REDDY&descAlignY=58" alt="Mothe Navadeep Reddy"/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090514,50:9333EA,100:22D3EE&height=230&section=header&text=NAVADEEP.exe&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=MOTHE%20NAVADEEP%20REDDY&descAlignY=58"/>
+# Mothe Navadeep Reddy
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=E879F9&center=true&vCenter=true&width=650&lines=SYSTEM+ONLINE;AI+%26+ML+Developer;Software+Engineering+Enthusiast;Computer+Vision+Developer;Capgemini+Student+Ambassador;Code.+Innovate.+Evolve." alt="Introduction"/>
+I'm a B.Tech Computer Science student specializing in AI and ML at **CMRCET** in Hyderabad, India (2024–2028). I build tools for reviewing code and resumes, and explore how computer vision models classify images.
 
-![Status](https://img.shields.io/badge/SYSTEM-ONLINE-00F5D4?style=for-the-badge)
-![Version](https://img.shields.io/badge/VERSION-3.0-B026FF?style=for-the-badge)
-![Location](https://img.shields.io/badge/LOCATION-INDIA-FF007F?style=for-the-badge)
+I'm open to **software engineering and applied AI internships** and technical collaborations. [Connect on LinkedIn](https://www.linkedin.com/in/mothe-navadeep-reddy-94b54b368/).
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mothe-navadeep-reddy-94b54b368/)
-[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/navadeep26-reddy)
+## Featured projects
 
-![Visitors](https://komarev.com/ghpvc/?username=navadeep26-reddy&color=blueviolet&style=flat-square&label=PROFILE+VISITORS)
-![Followers](https://img.shields.io/github/followers/navadeep26-reddy?style=flat-square&color=22D3EE)
-![Stars](https://img.shields.io/github/stars/navadeep26-reddy?style=flat-square&color=B026FF)
+### [CodePilot AI](https://github.com/navadeep26-reddy/CodePilotAI)
 
-</div>
+Import a public GitHub repository, browse its files and review Python findings against a specific commit. Ruff runs the static checks. Optional model feedback stays separate from the score.
 
----
+**React · TypeScript · FastAPI · SQLite · GitHub Actions**
 
-## ⚡ 01 // SYSTEM INITIALIZATION
+### [Resumind AI](https://github.com/navadeep26-reddy/Resumind-AI)
 
-```text
-> Initializing developer environment...
-> Loading AI and ML modules...
-> Establishing connection...
+Compare a resume with a job description, inspect how the document was parsed and review edits before exporting. The app supports scanned documents through OCR and explains its rule-based scoring.
 
-[ SYSTEM ONLINE ]
+**Python · Flask · OCR · PDF and DOCX processing · Docker**
 
-NAME       : Mothe Navadeep Reddy
-LOCATION   : Hyderabad, India
-EDUCATION  : B.Tech CSE (AI & ML)
-COLLEGE    : CMRCET
-GRADUATION : 2028
-STATUS     : Open to opportunities
+## Skills
 
-> Ready to engineer the future.
-```
+| Area | Tools and techniques | Project example |
+| --- | --- | --- |
+| Programming | Python, Java, JavaScript, TypeScript | [Java checkout and billing](https://github.com/navadeep26-reddy/Supermarket-Billing-System) |
+| Machine learning | scikit-learn, pandas, NumPy, random forests, label encoding | [Synthetic data classification](https://github.com/navadeep26-reddy/Health-Classifier-) |
+| Computer vision | OpenCV, TensorFlow, Keras, DenseNet121, confusion matrices | [Retinal image grading](https://github.com/navadeep26-reddy/AUTOMATED-LESION-BASED-DETECTION-OF-DIABETIC-RETINOPATHY-) |
+| Frontend | React, HTML, CSS, browser APIs | [Image previews and claim history](https://github.com/navadeep26-reddy/Instant-Motor-Claim-Estimator) |
+| Backend and storage | Flask, FastAPI, SQLite, REST APIs, GitHub OAuth | [Resume workspace](https://github.com/navadeep26-reddy/Resumind-AI) |
+| Data apps | Streamlit, Plotly, weather API integration | [Agriculture dashboard](https://github.com/navadeep26-reddy/AgriVision-Grow-) |
+| Testing and delivery | Git, GitHub Actions, pytest, Vitest, Ruff, Docker | [Code review and CI](https://github.com/navadeep26-reddy/CodePilotAI) |
 
-## 👾 02 // DEVELOPER PROFILE
+## More projects
 
-I am a Computer Science undergraduate specializing in
-Artificial Intelligence and Machine Learning, passionate
-about building intelligent applications and solving
-real-world problems through software engineering.
+| Project | What to explore |
+| --- | --- |
+| [Retinal image grading](https://github.com/navadeep26-reddy/AUTOMATED-LESION-BASED-DETECTION-OF-DIABETIC-RETINOPATHY-) | Compare graph CNN and DenseNet121 approaches to five severity grades. The prototype requires separate data and weights. |
+| [AgriVision Grow](https://github.com/navadeep26-reddy/AgriVision-Grow-) | Explore weather lookup and irrigation guidance in Streamlit. The checkout needs additional modules and sign-in pages. |
+| [AgriShield AI](https://github.com/navadeep26-reddy/AgriShield-AI) | Browse a React source export for climate alerts, crop advice and multilingual farmer support. |
+| [Health Classifier](https://github.com/navadeep26-reddy/Health-Classifier-) | Train a random forest on 5,000 synthetic records and inspect how the labels are generated. |
+| [College Course Registration](https://github.com/navadeep26-reddy/College-Course-Registration-System) | Follow enrollment, seat limits and fee calculations through a Flask route. |
+| [Instant Motor Claim Estimator](https://github.com/navadeep26-reddy/Instant-Motor-Claim-Estimator) | Preview a photo and track simulated estimates in a browser. |
+| [InAmigos Foundation webpage](https://github.com/navadeep26-reddy/InAmigos_Webpage) | Explore a static site for education, food distribution and environmental initiatives. |
+| [Supermarket Billing System](https://github.com/navadeep26-reddy/Supermarket-Billing-System) | Run a Java checkout with a product catalog, quantity checks and a GST calculation. |
 
-- 🎓 B.Tech CSE (AI & ML) | 2024–2028
-- 💼 Former Software Development Intern at InAmigos Foundation
-- 🚀 Capgemini Student Ambassador
-- 👥 Head of Training & Placements at CMRCET
-- 🤖 Interested in Applied AI and Computer Vision
-- 🌐 Full-Stack Application Development
-- 🤝 Open to internships and technical collaborations
+## Experience and leadership
 
----
+- **Former Software Development Intern, InAmigos Foundation** — Built web applications supporting NGO initiatives using Python, Flask and React.
+- **Student Ambassador, Capgemini**
+- **Head of Training & Placements, CMRCET**
 
-## 🧬 03 // TECH INVENTORY
+## Currently learning
 
-<div align="center">
+I'm studying advanced data structures and algorithms and exploring model deployment. I'm also developing **CheckWise**, a chess training project combining Stockfish analysis with natural-language explanations using React, Spring Boot, Firebase and Gemini.
 
-### Programming Languages
-
-<img src="https://skillicons.dev/icons?i=python,java,html,css&theme=dark"/>
-
-### Artificial Intelligence & Machine Learning
-
-<img src="https://skillicons.dev/icons?i=tensorflow,opencv&theme=dark"/>
-
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-
-### Full-Stack Development
-
-<img src="https://skillicons.dev/icons?i=react,spring,flask&theme=dark"/>
-
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-
-### Databases & Developer Tools
-
-<img src="https://skillicons.dev/icons?i=firebase,sqlite,git,github,githubactions,vscode&theme=dark"/>
-
-</div>
-
----
-
-## 🚀 04 // PROJECT MISSIONS
-
-### 🩺 MISSION 01 — RETINA AI
-
-**Automated Lesion-Based Detection of Diabetic Retinopathy**
-
-Computer vision and machine learning pipeline for retinal
-image analysis and lesion detection.
-
-`Python` `OpenCV` `Scikit-learn`
-
-[![Repository](https://img.shields.io/badge/VIEW_PROJECT-B026FF?style=for-the-badge&logo=github)](https://github.com/navadeep26-reddy/AUTOMATED-LESION-BASED-DETECTION-OF-DIABETIC-RETINOPATHY-)
-
-### 🌱 MISSION 02 — AGRIVISION GROW
-
-**AI-Powered Smart Agriculture Assistant**
-
-- Crop recommendation system
-- Plant disease detection using MobileNetV2
-- Weather and agricultural insights
-- Fertilizer and irrigation guidance
-
-`TensorFlow` `Streamlit` `SQLite` `Python`
-
-[![Repository](https://img.shields.io/badge/VIEW_PROJECT-B026FF?style=for-the-badge&logo=github)](https://github.com/navadeep26-reddy/AgriVision-Grow-)
-
-### ♟️ MISSION 03 — CHECKWISE
-
-**AI Chess Analysis & Training Platform**
-
-![Status](https://img.shields.io/badge/STATUS-IN_DEVELOPMENT-FFB000?style=flat-square)
-
-- Intelligent chess analysis using Stockfish
-- Natural-language explanations using Gemini
-- Interactive chessboard and training platform
-- Firebase authentication and data management
-
-`React` `Spring Boot` `Gemini` `Stockfish` `Firebase`
-
-### 🎓 MISSION 04 — COURSE REGISTRATION
-
-**Student Course Registration System**
-
-- Course enrollment and withdrawal
-- Live seat availability
-- Duplicate registration prevention
-- Responsive web interface
-
-`Python` `Flask` `HTML` `CSS`
-
-[![Repository](https://img.shields.io/badge/VIEW_PROJECT-B026FF?style=for-the-badge&logo=github)](https://github.com/navadeep26-reddy/College-Course-Registration-System)
-
-### 🚗 MISSION 05 — MOTOR CLAIM ESTIMATOR
-
-**AI-Assisted Vehicle Claim Estimation**
-
-Vehicle damage assessment and repair cost estimation.
-
-[![Repository](https://img.shields.io/badge/VIEW_PROJECT-B026FF?style=for-the-badge&logo=github)](https://github.com/navadeep26-reddy/Instant-Motor-Claim-Estimator)
-
-<div align="center">
-
-[![All Projects](https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-22D3EE?style=for-the-badge&logo=github&logoColor=black)](https://github.com/navadeep26-reddy?tab=repositories)
-
-</div>
-
----
-
-## 💼 05 // EXPERIENCE LOG
-
-### Software Development Intern
-
-**InAmigos Foundation**
-
-- Developed AI-based and full-stack web applications.
-- Built digital solutions supporting NGO initiatives.
-- Worked with Python, Flask, React and machine learning.
-- Collaborated on maintainable software development.
-
-### Leadership & Campus Engagement
-
-| Position | Organization |
-|---|---|
-| Head of Training & Placements | CMRCET |
-| Student Ambassador | Capgemini |
-| Former Software Development Intern | InAmigos Foundation |
-
----
-
-## 🏅 06 // CERTIFICATION VAULT
+## Certifications and coursework
 
 - Cisco — Python Essentials
 - Cisco — Introduction to Cybersecurity
@@ -185,70 +65,12 @@ Vehicle damage assessment and repair cost estimation.
 - UiPath Academy
 - GitHub Certification
 
----
+[Browse all repositories](https://github.com/navadeep26-reddy?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/mothe-navadeep-reddy-94b54b368/)
 
-## 📊 07 // GITHUB ANALYTICS
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=navadeep26-reddy&show_icons=true&theme=radical&hide_border=true&bg_color=090514&title_color=E879F9&icon_color=22D3EE&text_color=FFFFFF&include_all_commits=true" alt="GitHub statistics"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=navadeep26-reddy&layout=compact&theme=radical&hide_border=true&bg_color=090514&title_color=E879F9&text_color=FFFFFF" alt="Top languages"/>
-
-<br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=navadeep26-reddy&theme=radical&hide_border=true&background=090514&ring=B026FF&fire=22D3EE&currStreakLabel=E879F9" alt="GitHub streak"/>
-
-</div>
-
----
-
-## 📈 08 // CONTRIBUTION MATRIX
+## Contribution activity
 
 <div align="center">
 
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=navadeep26-reddy&bg_color=090514&color=E879F9&line=22D3EE&point=FFFFFF&area=true&hide_border=true&custom_title=DEVELOPER%20ACTIVITY%20MATRIX" alt="Contribution activity"/>
-
-</div>
-
----
-
-## 🎯 09 // ACTIVE MISSIONS
-
-```text
-╔══════════════════════════════════════════╗
-║          DEVELOPER MISSION LOG           ║
-╠══════════════════════════════════════════╣
-║ B.Tech CSE (AI & ML)       IN PROGRESS   ║
-║ Applied AI Development    ACTIVE        ║
-║ Computer Vision           ACTIVE        ║
-║ CheckWise                 IN DEVELOPMENT║
-║ Advanced DSA               LEARNING      ║
-║ Model Deployment           TARGET        ║
-║ Open Source                TARGET        ║
-║ Engineering Internship     TARGET        ║
-╚══════════════════════════════════════════╝
-```
-
----
-
-## 🌐 10 // ESTABLISH CONNECTION
-
-<div align="center">
-
-### Let's Build Something Extraordinary.
-
-Open to AI, ML, software engineering internships,
-technical collaborations and innovative projects.
-
-[![LinkedIn](https://img.shields.io/badge/ESTABLISH_CONNECTION-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mothe-navadeep-reddy-94b54b368/)
-
-[![GitHub](https://img.shields.io/badge/FOLLOW_MY_JOURNEY-B026FF?style=for-the-badge&logo=github)](https://github.com/navadeep26-reddy)
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=LEARN.+BUILD.+DEBUG.+EVOLVE.;THE+FUTURE+IS+PROGRAMMED.;THANK+YOU+FOR+VISITING.;END+OF+TRANSMISSION..." alt="Closing message"/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,50:9333EA,100:090514&height=130&section=footer"/>
 
 </div>

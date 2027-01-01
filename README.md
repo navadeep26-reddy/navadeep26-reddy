@@ -22,6 +22,8 @@ Compare a resume with a job description, inspect how the document was parsed and
 
 ## Skills
 
+[![Python](https://img.shields.io/static/v1?label=&message=Python&color=ddf4ff&style=flat)](https://github.com/topics/python) [![Java](https://img.shields.io/static/v1?label=&message=Java&color=ddf4ff&style=flat)](https://github.com/topics/java) [![TypeScript](https://img.shields.io/static/v1?label=&message=TypeScript&color=ddf4ff&style=flat)](https://github.com/topics/typescript) [![React](https://img.shields.io/static/v1?label=&message=React&color=ddf4ff&style=flat)](https://github.com/topics/react) [![Machine learning](https://img.shields.io/static/v1?label=&message=Machine%20learning&color=ddf4ff&style=flat)](https://github.com/topics/machine-learning) [![Computer vision](https://img.shields.io/static/v1?label=&message=Computer%20vision&color=ddf4ff&style=flat)](https://github.com/topics/computer-vision) [![GitHub profile](https://img.shields.io/static/v1?label=&message=GitHub%20profile&color=ddf4ff&style=flat)](https://github.com/topics/github-profile)
+
 | Area | Tools and techniques | Project example |
 | --- | --- | --- |
 | Programming | Python, Java, JavaScript, TypeScript | [Java checkout and billing](https://github.com/navadeep26-reddy/Supermarket-Billing-System) |

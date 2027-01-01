@@ -1,32 +1,29 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090514,50:9333EA,100:22D3EE&height=230&section=header&text=NAVADEEP.exe&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=MOTHE%20NAVADEEP%20REDDY&descAlignY=58" alt="Mothe Navadeep Reddy"/>
+<a id="top"></a>
 
-# Mothe Navadeep Reddy
+<div align="center">
 
-I'm a Computer Science student specializing in **AI and machine learning** at CMRCET in Hyderabad, India (B.Tech, 2024–2028). I work on computer vision and full-stack applications. My projects use camera footage to evaluate posture, retinal images to study disease severity and job descriptions to guide resume edits.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:10152B,55:493490,100:0891B2&amp;height=190&amp;section=header&amp;text=Mothe%20Navadeep%20Reddy&amp;fontSize=43&amp;fontColor=FFFFFF&amp;fontAlignY=35&amp;desc=Computer%20Vision%20%20%2F%20%20Machine%20Learning%20%20%2F%20%20Full-Stack%20Development&amp;descAlignY=57&amp;descSize=17" alt="Mothe Navadeep Reddy · Computer vision, machine learning and full-stack development" />
+
+**B.Tech in Computer Science (AI & ML) · CMRCET · Hyderabad, India · Class of 2028**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/mothe-navadeep-reddy-94b54b368/) [![Repositories](https://img.shields.io/badge/Repositories-493490?style=for-the-badge&logo=github&logoColor=white)](https://github.com/navadeep26-reddy?tab=repositories) [![Try Resumind AI](https://img.shields.io/badge/Try%20Resumind%20AI-0E7490?style=for-the-badge)](https://resumind-ai-production.up.railway.app/)
+
+</div>
+
+I build computer vision and web applications. My projects use two camera views to give feedback on posture, compare models for retinal image grading and help job seekers tailor a resume to a role.
 
 I'm open to **software engineering and applied AI internships** and technical collaborations.
 
-[LinkedIn](https://www.linkedin.com/in/mothe-navadeep-reddy-94b54b368/) · [Technical skills](#technical-skills) · [Featured projects](#featured-projects) · [All repositories](https://github.com/navadeep26-reddy?tab=repositories)
+[Featured projects](#featured-projects) · [Technical skills](#technical-skills) · [More projects](#more-projects) · [Experience](#experience-and-leadership) · [Contribution activity](#contribution-activity)
 
-## Technical skills
+## GitHub activity
 
-**Languages**  
-[![Python](https://img.shields.io/static/v1?label=&message=Python&color=2458A6&style=flat)](https://github.com/topics/python) [![Java](https://img.shields.io/static/v1?label=&message=Java&color=2458A6&style=flat)](https://github.com/topics/java) [![Kotlin](https://img.shields.io/static/v1?label=&message=Kotlin&color=2458A6&style=flat)](https://github.com/topics/kotlin) [![JavaScript](https://img.shields.io/static/v1?label=&message=JavaScript&color=2458A6&style=flat)](https://github.com/topics/javascript) [![TypeScript](https://img.shields.io/static/v1?label=&message=TypeScript&color=2458A6&style=flat)](https://github.com/topics/typescript)
+<div align="center">
 
-**Computer vision and AI**  
-[![OpenCV](https://img.shields.io/static/v1?label=&message=OpenCV&color=6941A5&style=flat)](https://github.com/topics/opencv) [![RTMPose](https://img.shields.io/static/v1?label=&message=RTMPose&color=6941A5&style=flat)](https://github.com/topics/rtmpose) [![TensorFlow](https://img.shields.io/static/v1?label=&message=TensorFlow&color=6941A5&style=flat)](https://github.com/topics/tensorflow) [![Keras](https://img.shields.io/static/v1?label=&message=Keras&color=6941A5&style=flat)](https://github.com/topics/keras) [![ONNX Runtime](https://img.shields.io/static/v1?label=&message=ONNX%20Runtime&color=6941A5&style=flat)](https://github.com/topics/onnx-runtime) [![TensorRT](https://img.shields.io/static/v1?label=&message=TensorRT&color=6941A5&style=flat)](https://github.com/topics/tensorrt) [![Whisper](https://img.shields.io/static/v1?label=&message=Whisper&color=6941A5&style=flat)](https://github.com/topics/whisper)
+<img width="49%" src="https://github-readme-stats-fast.vercel.app/api?username=navadeep26-reddy&amp;show_icons=true&amp;hide_rank=true&amp;bg_color=10152B&amp;title_color=67E8F9&amp;icon_color=C4B5FD&amp;text_color=E2E8F0&amp;border_color=303959&amp;border_radius=14&amp;custom_title=GitHub%20stats&amp;hide=issues,contribs&amp;show=reviews&amp;card_width=495&amp;line_height=32" alt="GitHub stats including stars, commits, pull requests and reviews" />
+<img width="49%" src="https://streak-stats.demolab.com?user=navadeep26-reddy&amp;background=10152B&amp;border=303959&amp;stroke=303959&amp;ring=67E8F9&amp;fire=C4B5FD&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;currStreakLabel=67E8F9&amp;sideLabels=C4B5FD&amp;dates=CBD5E1&amp;border_radius=14" alt="Total contributions, current streak and longest streak" />
 
-**Data and machine learning**  
-[![NumPy](https://img.shields.io/static/v1?label=&message=NumPy&color=006D70&style=flat)](https://github.com/topics/numpy) [![pandas](https://img.shields.io/static/v1?label=&message=pandas&color=006D70&style=flat)](https://github.com/topics/pandas) [![scikit-learn](https://img.shields.io/static/v1?label=&message=scikit-learn&color=006D70&style=flat)](https://github.com/topics/scikit-learn) [![Plotly](https://img.shields.io/static/v1?label=&message=Plotly&color=006D70&style=flat)](https://github.com/topics/plotly) [![Streamlit](https://img.shields.io/static/v1?label=&message=Streamlit&color=006D70&style=flat)](https://github.com/topics/streamlit)
-
-**Web and storage**  
-[![React](https://img.shields.io/static/v1?label=&message=React&color=125F91&style=flat)](https://github.com/topics/react) [![HTML](https://img.shields.io/static/v1?label=&message=HTML&color=125F91&style=flat)](https://github.com/topics/html) [![CSS](https://img.shields.io/static/v1?label=&message=CSS&color=125F91&style=flat)](https://github.com/topics/css) [![Flask](https://img.shields.io/static/v1?label=&message=Flask&color=125F91&style=flat)](https://github.com/topics/flask) [![FastAPI](https://img.shields.io/static/v1?label=&message=FastAPI&color=125F91&style=flat)](https://github.com/topics/fastapi) [![SQLite](https://img.shields.io/static/v1?label=&message=SQLite&color=125F91&style=flat)](https://github.com/topics/sqlite)
-
-**Desktop and 3D**  
-[![PySide6](https://img.shields.io/static/v1?label=&message=PySide6&color=794081&style=flat)](https://github.com/topics/pyside6) [![Unity](https://img.shields.io/static/v1?label=&message=Unity&color=794081&style=flat)](https://github.com/topics/unity)
-
-**Testing and delivery**  
-[![Git](https://img.shields.io/static/v1?label=&message=Git&color=38465B&style=flat)](https://github.com/topics/git) [![GitHub Actions](https://img.shields.io/static/v1?label=&message=GitHub%20Actions&color=38465B&style=flat)](https://github.com/topics/github-actions) [![pytest](https://img.shields.io/static/v1?label=&message=pytest&color=38465B&style=flat)](https://github.com/topics/pytest) [![Vitest](https://img.shields.io/static/v1?label=&message=Vitest&color=38465B&style=flat)](https://github.com/topics/vitest) [![Ruff](https://img.shields.io/static/v1?label=&message=Ruff&color=38465B&style=flat)](https://github.com/topics/ruff) [![Docker](https://img.shields.io/static/v1?label=&message=Docker&color=38465B&style=flat)](https://github.com/topics/docker)
+</div>
 
 ## Featured projects
 
@@ -48,7 +45,30 @@ This research prototype compares a graph convolutional network and DenseNet121 a
 
 **Image preprocessing** · Deep learning · Model evaluation · OpenCV and Keras
 
+## Technical skills
+
+**Languages**  
+[![Python](https://img.shields.io/static/v1?label=&message=Python&color=2458A6&style=flat)](https://github.com/topics/python) [![Java](https://img.shields.io/static/v1?label=&message=Java&color=2458A6&style=flat)](https://github.com/topics/java) [![Kotlin](https://img.shields.io/static/v1?label=&message=Kotlin&color=2458A6&style=flat)](https://github.com/topics/kotlin) [![JavaScript](https://img.shields.io/static/v1?label=&message=JavaScript&color=2458A6&style=flat)](https://github.com/topics/javascript) [![TypeScript](https://img.shields.io/static/v1?label=&message=TypeScript&color=2458A6&style=flat)](https://github.com/topics/typescript)
+
+**Computer vision and AI**  
+[![OpenCV](https://img.shields.io/static/v1?label=&message=OpenCV&color=6941A5&style=flat)](https://github.com/topics/opencv) [![RTMPose](https://img.shields.io/static/v1?label=&message=RTMPose&color=6941A5&style=flat)](https://github.com/topics/rtmpose) [![TensorFlow](https://img.shields.io/static/v1?label=&message=TensorFlow&color=6941A5&style=flat)](https://github.com/topics/tensorflow) [![Keras](https://img.shields.io/static/v1?label=&message=Keras&color=6941A5&style=flat)](https://github.com/topics/keras) [![ONNX Runtime](https://img.shields.io/static/v1?label=&message=ONNX%20Runtime&color=6941A5&style=flat)](https://github.com/topics/onnx-runtime) [![TensorRT](https://img.shields.io/static/v1?label=&message=TensorRT&color=6941A5&style=flat)](https://github.com/topics/tensorrt) [![Whisper](https://img.shields.io/static/v1?label=&message=Whisper&color=6941A5&style=flat)](https://github.com/topics/whisper)
+
+**Data and machine learning**  
+[![NumPy](https://img.shields.io/static/v1?label=&message=NumPy&color=006D70&style=flat)](https://github.com/topics/numpy) [![pandas](https://img.shields.io/static/v1?label=&message=pandas&color=006D70&style=flat)](https://github.com/topics/pandas) [![scikit-learn](https://img.shields.io/static/v1?label=&message=scikit-learn&color=006D70&style=flat)](https://github.com/topics/scikit-learn) [![Plotly](https://img.shields.io/static/v1?label=&message=Plotly&color=006D70&style=flat)](https://github.com/topics/plotly) [![Streamlit](https://img.shields.io/static/v1?label=&message=Streamlit&color=006D70&style=flat)](https://github.com/topics/streamlit)
+
+**Web and storage**  
+[![React](https://img.shields.io/static/v1?label=&message=React&color=125F91&style=flat)](https://github.com/topics/react) [![HTML](https://img.shields.io/static/v1?label=&message=HTML&color=125F91&style=flat)](https://github.com/topics/html) [![CSS](https://img.shields.io/static/v1?label=&message=CSS&color=125F91&style=flat)](https://github.com/topics/css) [![Flask](https://img.shields.io/static/v1?label=&message=Flask&color=125F91&style=flat)](https://github.com/topics/flask) [![FastAPI](https://img.shields.io/static/v1?label=&message=FastAPI&color=125F91&style=flat)](https://github.com/topics/fastapi) [![SQLite](https://img.shields.io/static/v1?label=&message=SQLite&color=125F91&style=flat)](https://github.com/topics/sqlite)
+
+**Desktop and 3D**  
+[![PySide6](https://img.shields.io/static/v1?label=&message=PySide6&color=794081&style=flat)](https://github.com/topics/pyside6) [![Unity](https://img.shields.io/static/v1?label=&message=Unity&color=794081&style=flat)](https://github.com/topics/unity)
+
+**Testing and delivery**  
+[![Git](https://img.shields.io/static/v1?label=&message=Git&color=38465B&style=flat)](https://github.com/topics/git) [![GitHub Actions](https://img.shields.io/static/v1?label=&message=GitHub%20Actions&color=38465B&style=flat)](https://github.com/topics/github-actions) [![pytest](https://img.shields.io/static/v1?label=&message=pytest&color=38465B&style=flat)](https://github.com/topics/pytest) [![Vitest](https://img.shields.io/static/v1?label=&message=Vitest&color=38465B&style=flat)](https://github.com/topics/vitest) [![Ruff](https://img.shields.io/static/v1?label=&message=Ruff&color=38465B&style=flat)](https://github.com/topics/ruff) [![Docker](https://img.shields.io/static/v1?label=&message=Docker&color=38465B&style=flat)](https://github.com/topics/docker)
+
 ## More projects
+
+<details>
+<summary>Explore eight more projects in web development, agriculture and machine learning</summary>
 
 | Project | What to explore |
 | --- | --- |
@@ -61,6 +81,8 @@ This research prototype compares a graph convolutional network and DenseNet121 a
 | [InAmigos Foundation webpage](https://github.com/navadeep26-reddy/InAmigos_Webpage) | Explore a static site for education, food distribution and environmental initiatives. |
 | [Supermarket Billing System](https://github.com/navadeep26-reddy/Supermarket-Billing-System) | Run a Java checkout with a product catalog, quantity checks and a GST calculation. |
 
+</details>
+
 ## Experience and leadership
 
 - **Former Software Development Intern, InAmigos Foundation** — Built web applications supporting NGO initiatives using Python, Flask and React.
@@ -71,7 +93,8 @@ This research prototype compares a graph convolutional network and DenseNet121 a
 
 I'm studying advanced data structures and algorithms and exploring model deployment. I'm also developing **CheckWise**, a chess training project combining Stockfish analysis with natural-language explanations using React, Spring Boot, Firebase and Gemini.
 
-## Certifications and coursework
+<details>
+<summary><strong>Certifications and coursework</strong></summary>
 
 - Cisco — Python Essentials
 - Cisco — Introduction to Cybersecurity
@@ -81,12 +104,19 @@ I'm studying advanced data structures and algorithms and exploring model deploym
 - UiPath Academy
 - GitHub Certification
 
-[Browse all repositories](https://github.com/navadeep26-reddy?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/mothe-navadeep-reddy-94b54b368/)
+</details>
 
 ## Contribution activity
 
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=navadeep26-reddy&amp;bg_color=10152B&amp;color=C4B5FD&amp;line=67E8F9&amp;point=FFFFFF&amp;area=true&amp;hide_border=true&amp;custom_title=Contributions%20over%20the%20last%2031%20days" alt="Daily GitHub contributions over the last month" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/navadeep26-reddy/navadeep26-reddy/output/github-snake-dark.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/navadeep26-reddy/navadeep26-reddy/output/github-snake.svg" alt="Animated snake tracing my GitHub contribution calendar">
+</picture>
+
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=navadeep26-reddy&bg_color=090514&color=E879F9&line=22D3EE&point=FFFFFF&area=true&hide_border=true&custom_title=DEVELOPER%20ACTIVITY%20MATRIX" alt="Contribution activity"/>
+[Connect on LinkedIn](https://www.linkedin.com/in/mothe-navadeep-reddy-94b54b368/) · [Browse all repositories](https://github.com/navadeep26-reddy?tab=repositories) · [Back to top](#top)
 
 </div>
